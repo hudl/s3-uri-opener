@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "S3 URI Opener",
+  "version": "1.0.0",
+  "description": "Type 's3' + space in the address bar, paste an s3:// URI or S3 URL, and jump straight to that object in the AWS S3 console.",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "omnibox": {
+    "keyword": "s3"
+  },
+  "host_permissions": [
+    "https://*.s3.amazonaws.com/*",
+    "https://*.s3.*.amazonaws.com/*"
+  ]
+}
