@@ -1,5 +1,7 @@
 # S3 URI Opener
 
+![demo](demo.gif)
+
 Chrome extension: type `s3` + space in the address bar, paste an `s3://` URI
 (or an `https://...amazonaws.com` URL), hit Enter, and it opens that object
 in the AWS S3 console.
